@@ -7,6 +7,8 @@
 
 This guide will help you integrate the Pngme SDK v7.0.0 with your Flutter application to collect and analyze SMS data.
 
+**NOTE:** Pngme currently provides its SDK as a native Android library written in Kotlin, not as a dedicated Flutter package. This integration guide shows you how to create a bridge between your Flutter app and the native Pngme SDK using Flutter's Method Channel mechanism. This approach allows your Flutter app to access the specialized Android functionality needed to read SMS messages and process financial data, while maintaining most of your application logic in Dart. By following these steps, you'll create a seamless connection between Flutter and the Pngme SDK that maintains performance and full access to the SDK's capabilities.
+
 ## Prerequisites
 * Flutter development environment set up
 * Android Studio installed
